@@ -30,6 +30,10 @@ Demo: https://a-11-oy.com · Verify in 60s: `git clone https://github.com/szl-ho
 [Product](https://a-11-oy.com) · [Proof](https://a11oy.net) · [GitHub organization](https://github.com/szl-holdings)
 <!-- /szl:header -->
 
+## Scope and data boundary
+
+This is a public repository for an append-only, hash-linked receipt-chain ledger and witnessed AI-governance agreement. The excerpt does not state whether the repository is non-clinical, whether it accepts PHI or patient data, or whether it is synthetic-only; these properties are UNKNOWN.
+
 ## 💡 Why it matters
 
 It removes the single point of failure in AI governance: no one component (and no one compromised key) can wave an action through. Every approved action carries independently verifiable signatures, so auditors can prove after the fact exactly who agreed and why.
@@ -45,6 +49,14 @@ org-admin token: HTTP 404, identical to a never-created name; absent from the
 [docs.szlholdings.com](https://szl-holdings.github.io/docs-site) for the public product walkthrough.
 
 ## ⚡ Quick start (30 seconds)
+
+## What this is NOT
+
+- Safety and liveness are not proven; they are Conjecture 2 and Conjecture 3 and remain proof-deferred.
+- Λ is not a theorem or a "green" result; it is Conjecture 1 and is advisory.
+- The implementation does not by itself establish third-party deployment, interoperability, or production qualification; it demonstrates a 3-of-4 DSSE/ECDSA-P256 agreement protocol.
+- An action is not canonical with 2-of-4 or fewer signatures; those cases are rejected. Canonical status requires at least three valid `allow` signatures over the same action.
+- The former interactive BFT 3-of-4 witnessed-consensus demo Space is not available; it has been removed and no longer exists.
 
 ```bash
 git clone https://github.com/szl-holdings/khipu-consensus.git
